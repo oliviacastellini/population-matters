@@ -1,5 +1,5 @@
 ---
-title: "Tu ADN no determina tu destino"
+title: "Tu ADN no determina tu destino 3/4"
 subtitle: "Parte tres de una serie de cuatro blogs sobre epigenética y salud"
 description: "¿Existe representación inclusiva en investigación?"
 date: "2026-11-24"

@@ -1,5 +1,5 @@
 ---
-title: "Your DNA is not your fate"
+title: "Your DNA is not your fate 3/4"
 subtitle: "Part three of a series of four blogs about epigenetics and health"
 description: "Whose biology are we studying?"
 date: "2026-11-24"

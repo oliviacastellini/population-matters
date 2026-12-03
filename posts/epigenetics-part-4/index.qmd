@@ -1,0 +1,122 @@
+---
+title: "Your DNA is not your fate 4/4"
+subtitle: "Last part of a series of four blogs about epigenetics and health"
+description: "Can your epigenome tell you how old you are?"
+date: "2026-11-30"
+categories:
+  - Epigenetics
+  - Your DNA is not your fate
+image: "images/cover.png"
+toc: true
+page-layout: article
+---
+
+::: {.blog-collaboration}
+
+::: {.blog-collaboration-logo}
+<div style="display: flex; align-items: center; gap: 15px;">
+  <img src="images/UoE_logo.webp" style="width: 90px; height: auto;">
+  <img src="images/igc_logo.jpg" style="width: 90px; height: auto;">
+</div>
+:::
+
+::: {.blog-collaboration-text}
+**Originally published in collaboration with the Institute of Genetics and Cancer, University of Edinburgh.**
+
+[Read the original article](https://blogs.ed.ac.uk/institute-genetics-cancer/2026/11/30/can-your-epigenome-tell-you-how-old-you-are/)
+:::
+
+:::
+
+---
+
+<!-- TEXT-->
+
+Consider two people who celebrate their 50th birthdays on the exact same day. They have lived the same length of time, but their bodies tell otherwise. One of them may already be suffering from various diseases or infections that occur with age, while the other is generally healthier. Can researchers quantify these differences? 
+
+## Is there a way to measure time within our DNA?
+One of the fascinating aspects of DNA methylation is the fact that some of these modifications have quite consistent changes throughout the life span of an organism. At some positions within our genome, the level of DNA methylation increases with age; whereas at other sites, it decreases.
+
+However, how do we find these positions?
+
+Remember from the second blog, where I talked about how one could compare DNA methylation levels between patients with and without a disease? Well, we can do the same thing for age.
+
+Think of taking DNA methylation measurements of thousands of individuals across thousands of positions on their genome depending on their age. In some cases, there may be very little variability in position. In others, there will be a gradual increase or decrease. And some, would vary depending on the life stage that is being explored.
+
+![DNA methylation modifications with age. Adapted from Fedor Galkin. EurekAlert-AAAS. 2020](images/ageing.png){width=85% fig-align="center"}
+
+Now, comes the fun part. Instead of using one’s age to understand their DNA methylation patterns, what happens when we use one’s DNA methylation patterns to estimate their age?
+This is the concept of **epigenetic clocks**.
+
+## Building epigenetic clocks
+
+In 2013, Steve Horvath introduced an innovative study which would be especially important for the epigenetic ageing research. They used DNA methylation from around 8,000 samples of various human tissues and cells, and they came up with a mathematical formula based on the analysis of DNA methylation at 353 particular genomic sites which could help to predict chronological age. But how is that done?
+
+Let's assume that we have selected several sites in DNA where methylation depends on age. Some of those sites might be especially informative, while others might be not. With the help of statistical methods, scientists can select and integrate data from the informative sites into one age estimation formula. After developing the model, we could get a new sample from an independent person without knowing their age and estimate it using their DNA methylation. Isn’t it amazing?
+
+But what if we already know someone’s age? Why do we need any predictions at all?
+
+**Knowing the chronological age does not give information about how fast you are biologically ageing.**
+
+This is exactly where epigenetic clocks become really useful. For example, let's imagine that you are 50 years old, but the epigenetic clock shows that you are 57. And the same person aged 50 gets an estimation of 45. What does this mean? Are you ageing faster than that other person?
+
+Not exactly, more information is needed in order to firmly conclude that. 
+
+The first generation of epigenetic clocks was created to measure the age of the individuals. Scientists then started exploring whether or not the discrepancies between the predictions and the actual chronological age were associated with some health issues, diseases related to ageing, or mortality.
+
+This is how the idea of epigenetic age acceleration emerged. However, researchers began to explore another option: why don't we create an epigenetic clock that can give us the information regarding the physiological age of a person instead of his or her chronological age? Thus, second generation clocks that can help measure physiological health of a person or predict mortality risks were developed. 
+
+Imagine as an example a race between two racers: your chronological age and biological age. Chronological age will always run at a constant pace, each passing year adds another year to it. Biological age, on the other hand, can run at different speeds. In some instances, it might run faster than your chronological age, while in others it will be slower. While some epigenetic clocks try to give a prediction about the position in the race of your biological age, others try to predict the pace.
+
+Knowing your position in the race does not equal knowing the pace of your age. 
+
+![Epigenetic age acceleration with race visualization](images/eaa.png){width=85% fig-align="center"}
+
+Thus, it is important to note that there is **no single epigenetic clock for all characteristics of ageing**, they capture different parts about our biology.
+
+## What can we learn from spitting in a tube
+
+Most of the work done on epigenetics ageing was done on blood samples. But what if we could get some of that information from as simple as saliva? One of the questions I am working on in my research in University of Edinburgh.
+
+Saliva is one of the samples which are interesting because it is really easy to collect and non-invasive. It may not even require a health professional. It may be beneficial for molecular research especially when collecting samples from children and old patients or even populations for several years.
+
+However, is it the same as blood? This is one of the challenges. Do you remember that different cells have different DNA methylation patterns? Well, the composition of the cells in the saliva sample is different from the one in the blood sample. Therefore, even if we manage to extract both blood and saliva samples from the same individual on the same day, it does not mean that there will be an identical pattern of DNA methylation in both samples. Some age-dependent marks of DNA methylation could overlap in the two types of tissues, whereas others could not. And this gives rise to a number of intriguing questions.
+
+Can the clocks which were initially designed to investigate ageing using blood samples be applied to saliva as well? Are they measuring the same biological information? Or do we need to develop novel tools for saliva?
+
+The fact is that our ability to determine the age of the organism precisely in two different tissues does not mean that we are measuring the same biological characteristics of the person.
+
+## But ageing is not just about getting older
+
+An interesting question to ask is whether the DNA methylation changes in a constant rate through life. If we measure the DNA methylation at a certain position in their genome in people ranging in age from 10 years old up to 80, we could detect an overall trend in the reduction of methylation with the increase in age. But this does not mean that the reduction of methylation between ages 10 and 20 is equal to the reduction between 60 and 70. In our bodies there are significant biological events throughout all the stages of our life cycle, especially during the childhood and adolescence in which some of the changes may appear rapidly and stabilise later. 
+
+So, maybe ageing is not only about understanding where we stand now, but how we got here and how our biology changes on its way.
+
+## But ageing of whom?
+
+If you have been following previous blogs, I’m sure you already know where I’m going with this section.
+Epigenetic clocks are mathematical models constructed based on data collected from real people. What would happen if these clocks are applied to groups of people that were underrepresented during their creation?
+
+*Cruz-Gonzalez and co-authors* in 2026 published an article where they studied a number of epigenetic clocks in populations that differ genetically. It appeared that some of these clocks do not work as well in predicting chronological age of people who carry significant African genetic load.
+It is interesting to note that some DNA methylation sites used by these clocks were affected by genetic variants which occur at various frequencies among different populations. Do you remember our discussion in the previous blog about genetics and epigenetics?
+
+Let’s now consider a scenario where your age measured by an epigenetic clock is some years more than your actual chronological age. How do we establish if this is due to the differences in your ageing process or due to our measurement tool? This is just one aspect of the problem. Environmental and social exposures along with genetic variation are some of the other factors which should be considered when constructing the model.
+
+![Diverse populations. Adapted from Darryl Leja NHGRI; UW Medicine Newsroom. Diverse human genomes reveal complex genetic variation. 2025](images/dnapopulations.png){width=85% fig-align="center"}
+
+There is increasing research being conducted on the use of epigenetic clocks to study disease risk and also to assess therapies to retard the process of ageing. However, before making any such findings available for clinical use, we need to have a clear idea regarding what these methods tell us, how accurate they are and who they apply to.
+
+Constructing a biomarker is one step. Interpretation is another.
+
+## Your DNA is not your fate
+
+I began this series because when I’m being asked about my research and I mention epigenetics, right after people claim me to let them know what can they do in their lives to avoid those changes. But as you have seen so far, it’s never that simple.
+
+We have learned about how our DNA can tell many different things about our biology it is not just an instructions’ book, how researchers study epigenetics, how molecular data can turn our views on diseases upside down, and how crucial it is to critically think about whose biology we are talking about.
+But we have also learned how these small chemical signatures may help us understand our development over time. However, there is one lesson above all others that I hope you have learned from this series: our biology never has an easy explanation.
+
+Our genes, environment, experiences, and the biological processes occurring inside our body interact all the time. Epigenetics provides us with an additional layer to understanding this complexity. It does not solve all the problems, but it gives us the opportunity to ask questions that, until recently, seemed impossible to be answered.
+
+Your DNA does not predetermine your fate. Your epigenome does not predetermine it either.
+
+*Thank you for keep up with me till the end!*  

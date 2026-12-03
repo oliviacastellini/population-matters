@@ -1,6 +1,6 @@
 
 ---
-title: "Your DNA is not your fate"
+title: "Your DNA is not your fate 1/4"
 subtitle: "Part one of a series of four blogs about epigenetics and health"
 description: "You are more than your DNA"
 date: "2026-11-09"

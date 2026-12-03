@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const pages = [
     { en: "Home", es: "Inicio", file: "index.html" },
-    { en: "Stories", es: "Historias", file: "stories.html" },
+    { en: "Blog", es: "Blog", file: "stories.html" },
     { en: "Projects", es: "Proyectos", file: "projects.html" },
     { en: "About", es: "Sobre mí", file: "about.html" }
   ];

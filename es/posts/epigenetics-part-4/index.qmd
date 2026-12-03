@@ -1,0 +1,118 @@
+---
+title: "Tu ADN no determina tu destino 4/4"
+subtitle: "Parte final de una serie de cuatro blogs sobre epigenética y salud"
+description: "¿Qué puede decirte tu epigenoma de tu edad?"
+date: "2026-11-30"
+categories:
+  - Epigenética
+  - Tu ADN no determina tu destino
+image: "images/cover.png"
+toc: true
+page-layout: article
+---
+
+::: {.blog-collaboration}
+
+::: {.blog-collaboration-logo}
+<div style="display: flex; align-items: center; gap: 15px;">
+  <img src="images/UoE_logo.webp" style="width: 90px; height: auto;">
+  <img src="images/igc_logo.jpg" style="width: 90px; height: auto;">
+</div>
+:::
+
+::: {.blog-collaboration-text}
+**Originariamente publicado en colaboración con el Instituto de Genética y Cancer de la Universidad de Edimburgo.**
+
+[Lee el artículo original en inglés](https://blogs.ed.ac.uk/institute-genetics-cancer/2026/11/30/can-your-epigenome-tell-you-how-old-you-are/)
+:::
+
+:::
+
+---
+
+<!-- TEXT-->
+
+Imagina dos personas que celebran su 50 cumpleaños el mismo día. Han vivido lo mismo pero sus cuerpos dicen lo contrario. Una de ellas ha pasado varios procesos de enfermedades e infecciones, mientras que la otra en general ha vivido sin ninguna enfermedad. ¿Se pueden medir estas diferencias?
+
+## Medir el tiempo en el ADN
+
+Un aspecto interesante de la metilación del ADN es que muestra cambios a lo largo de la vida de un individuo. En algunas partes del genoma, el nivel de metilación aumenta con la edad y en otras disminuye. 
+
+En la segunda parte de esta serie de blogs, hablamos como ejemplo, de cómo se podían comparar los niveles de metilación entre grupos de personas con y sin una enfermedad concreta. Pues, con la edad, se puede hacer lo mismo. Si medimos la metilación de miles de individuos en miles de posiciones del genoma en función de la edad, en algunos casos veremos que, en un lugar concreto del genoma habrá muy poca variabilidad en la metilación entre todas las personas, pero en otros casos se observará un cambio gradual. Y algunos variarán en función del momento vital que estén viviendo esas personasque forman parte del estudio. Con esto quiero decir que, si por ejemplo, solo estudiamos adolescentes habrá cambios asociados a la edad en función de los cambios biológicos que ocurren en esta etapa vital. 
+
+![Modificaciones de la metilación del ADN con la edad. Adaptada de la figura del autor Fedor Galkin en EurekAlert-AAAS. 2020](images/ageing.png){width=85% fig-align="center"}
+
+Pero ahora empieza la parte interesante. ¿Y si en lugar de usar la edad de una persona para descubrir cambios en su metilación, usamos la metilación para estimar la edad?
+
+Este es el concepto que usan los modelos a los que llamamos **relojes epigenéticos**. 
+
+## La historia de los relojes epigenéticos
+
+En 2013, Steve Horvath introdujo un estudio que cambió el rumbo de la investigación de la edad epigenética. Usaron metilación del ADN de unas 8.000 muestras de tejidos y células y desarrollaron una fórmula matemática basada en la metilación de 353 sitios específicos en el genoma que ayudaba a estimar la edad cronológica. ¿Pero esto cómo puede ser?
+
+Asumamos que hemos identificado lugares en el ADN donde la metilación cambia en función de la edad. Algunos de estos sitios van a ser especialmente interesantes porque los cambios van a ser más notables, otros no lo serán tanto y por ello no contribuirán a estimar la edad. Con ayuda de modelos estadísticos, se pueden seleccionar los lugares con mayores cambios y que nos dan más información sobre la edad, e integrar estos datos para crear una fórmula de estimación. Una vez que tenemos este modelo, se puede coger el ADN de otra persona independiente y conocer su edad estimada a partir de su metilación. Increíble, ¿no?
+
+Pero claro, normalmente saber la edad de una persona no es tan difícil, ¿para qué queremos complicarnos con modelos predictivos y matemáticas si es tan simple como preguntar (normalmente)?
+
+**Conocer la edad cronológica no te da información sobre cómo de rápido o lento envejeces internamente y biológicamente.**
+
+Y esto es para lo que los relojes epigenéticos son especialmente útiles. Por ejemplo, si nos imaginamos de nuevo a las dos personas que celebran sus 50. La primera obtiene una estimación de la edad basada en su metilación de 57 y la segunda de 45. ¿Qué significa esto? Entonces, ¿una persona está envejeciendo más rápido de que la otra?
+
+Sí, pero no exactamente. Hace falta más información para concluirlo. Porque los diferentes relojes epigenéticos no capturan la misma información. 
+
+Existen dos tipos de relojes. Los de primera generación fueron creados para medir la edad de las personas. Con esta información, diferentes investigaciones posteriores se centraron en buscar las diferencias entre las diferentes predicciones y la edad cronológica, porque a lo mejor una mejor o peor estimación dependía de problemas de salud, enfermedades relacionadas con la edad o incluso mortalidad. Así es como surge el concepto de la aceleración de la edad epigenética y por ello, se empezó a pensar que podría ser más interesante crear relojes que capturaran las condiciones fisiológicas de las personas, más que la edad cronológica en sí. Los relojes de segunda generación por tanto, se basan en esta segunda ola de preguntas y algunos predicen la salud o incluso el riesgo de mortalidad. 
+
+Para que visualmente todo esto sea más claro, imagina una carrera entre dos personas: una será tu edad cronológica y la otra la epigenética o biológica. Tu edad en años siempre va a la misma velocidad; sumamos anualmente, pero la biológica, puede correr a diferentes velocidades. A veces puede ir más rápido y otras más lento. Mientras que algunos relojes te dan la predicción de la posición en la carrera de tu edad biológica, otros estiman la velocidad. 
+
+**Saber cómo de lejos estas de la meta no necesariamente indica cómo de rápido vas.**
+
+![Aceleración de la edad epigenética visualizada como una carrera](images/EAA_ES.png){width=85% fig-align="center"}
+
+Es importante concluir por lo tanto, que, **no existe un reloj epigenético que capture todos los procesos que están implicados en tu envejecimiento**.
+
+## ¿Qué se puede aprender de escupir en un tubo?
+
+La mayoría de los estudios de epigenética y edad se han hecho a partir de muestras de sangre. Pero, ¿y si pudiésemos obtener la misma información a partir de la saliva? Es una de las preguntas que estamos intentando resolver en mi investigación en la Universidad de Edimburgo. 
+
+La saliva es una muestra valiosa, ya que es muy fácil de tomar y de manera no invasiva. Incluso no requiere de la ayuda de un profesional. Esto es especialmente importante porque permite ampliar las muestras a la hora de reclutar a gente para investigación. Y no solo ampliar en número,  sino también, acceder a grupos poblacionales generalmente menos accesibles como son pacientes mayores o niños. Incluso facilita poder hacer seguimiento a lo largo del tiempo. 
+
+Pero, ¿es igual que la sangre? Si recuerdas de blog anteriores, al extraer la metilación estamos obteniendo la media de la metilación de todas las células que la componen. Pues con la saliva es lo mismo, sin embargo, la composición celular es diferente. Por lo tanto, si extraemos sangre y saliva del mismo individuo, el mismo día, los patrones de metilación no van a ser exactamente iguales, habrá solapamiento, pero no serán idénticos. Y de aquí nos surgen nuevas preguntas. 
+
+Si los relojes epigenéticos están construidos a partir de la sangre, ¿se puede extrapolar a saliva? ¿miden la misma información o necesitamos nuevos modelos para la saliva?
+Porque claro, predecir la edad a partir de diferentes tejidos (sangre vs saliva) es fácil y será similar, pero esto no quiere decir que estemos midiendo los mismos procesos biológicos. 
+
+## La edad no es lo mismo que el envejecimiento
+
+Otro punto relevante es saber si estos cambios de metilación se producen a la misma velocidad o de la misma manera a lo largo de toda una vida. Si medimos una marca específica, en un lugar específico, en gente de entre 10 y 80 años, podemos calcular una media de la tendencia del nivel de metilación. Sin embargo, esto no significa que la reducción o aumento de la metilación entre los 10 y los 20 años sea igual a la que ocurrirá entre los 60 y los 70. En nuestra vida pasamos por etapas muy concretas y con muchos procesos biológicos diferentes, la infancia no es igual que la adolescencia o la adultez. Pueden ocurrir cambios muy rápido durante estas etapas más tempranas que luego se pueden estabilizar en el tiempo.  
+
+Por eso a lo mejor el concepto de edad no es solo la que tenemos en el presente sino **cómo hemos llegado hasta aquí y cómo cambiaremos en el resto del camino**. 
+
+## Para quién se crean estos modelos 
+
+Si has venido siguiendo los blogs, ya sabrás por donde va esta sección. 
+
+Los relojes epigenéticos son modelos que se basan en datos recolectados de gente real. Una vez más, ¿qué perfiles y contextos tiene esa gente?
+Un estudio publicado de Cruz-Gonzalez y co-autores en 2026 descubre que, al aplicar algunos relojes en poblaciones diversas, la predicción de la edad no es tan precisa en poblaciones con ascendencia genética africana.
+
+Es importante mencionar que muchas de las marcas de metilación que usan de referencia estos relojes están asociadas con variantes genéticas y si recordamos, estas variantes, se encuentra con mayor o menor frecuencia en función de la población. 
+
+Si ahora consideramos el mismo escenario de la persona que tiene 50 años, pero 57 estimados. ¿Cómo sabemos que este cambio es por la edad y no porque esta persona no esté bien representada en el modelo? Los factores poblaciones y ambientales son importantes de considerar. 
+
+![Poblaciones diversas. Adaptada de la figura de Darryl Leja NHGRI en UW Medicine Newsroom. Diverse human genomes reveal complex genetic variation. 2025](images/dnapopulations.png){width=85% fig-align="center"}
+
+Existen investigaciones recientes donde se están usando los relojes para estudiar el riesgo de desarrollar enfermedades e incluso para terapias de desaceleración de procesos de envejecimiento. Por eso, es importante saber con quién se ha construido la predicción y a quién se le está aplicando. 
+
+Construir el biomarcador es un paso, interpretarlo otro.   
+
+## El ADN no determina tu destino 
+
+Empecé esta serie porque cada vez que me preguntan sobre mi investigación y menciono la epigenética, la siguiente pregunta siempre reclama qué se puede hacer en el día a día para evitar estos cambios. Pero como hemos visto, nunca es tan fácil. 
+
+Espero haber sabido transmitir cómo el ADN puede decirte tantas cosas independientemente de ser el libro de instrucciones, cómo estudiamos la epigenética en investigación y cómo la información molecular puede darte mucha más información que simples diagnósticos. Puede ayudar a entender para quién estudiamos todo esto y a quién hace falta incluir. Además de demostrar que no solo esto es importante para el estudio de enfermedades, sino también para algo por lo que todas pasamos, que es el envejecimiento. 
+
+No existen respuestas sencillas porque todo nuestro ambiente juega un papel concreto, pero la epigenética proporciona una capa adicional que ayuda a desenredar la complejidad. 
+
+El ADN no determina tu destino, pero el epigenoma tampoco.
+
+*Gracias por quedarte hasta el final*
+
