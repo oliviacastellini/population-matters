@@ -1,8 +1,21 @@
 
-document.addEventListener("DOMContentLoaded", function () {
-  const isSpanish = window.location.pathname
-    .split("/")
-    .includes("es");
+function setupLanguage() {
+
+  const path = window.location.pathname;
+
+  // Compatible con GitHub Pages y Quarto preview
+  const root = path.startsWith("/population-matters/")
+    ? "/population-matters/"
+    : "/";
+
+  const relativePath = path.substring(root.length);
+  const isSpanish = relativePath.startsWith("es/");
+
+  const pagePath = isSpanish
+    ? relativePath.substring(3)
+    : relativePath;
+
+  const languageRoot = root + (isSpanish ? "es/" : "");
 
   const pages = [
     { en: "Home", es: "Inicio", file: "index.html" },
@@ -11,42 +24,50 @@ document.addEventListener("DOMContentLoaded", function () {
     { en: "About", es: "Sobre mí", file: "about.html" }
   ];
 
-  const path = window.location.pathname;
-  const root = isSpanish
-    ? path.substring(0, path.lastIndexOf("/es/") + 1)
-    : path.substring(0, path.lastIndexOf("/") + 1);
-
   document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
+
     const label = link.textContent.trim();
-    const page = pages.find(p => p.en === label || p.es === label);
+
+    // Cambiar idioma conservando la página actual
+    if (label === "EN" || label === "ES") {
+
+      link.href = root
+        + (label === "ES" ? "es/" : "")
+        + pagePath;
+
+      return;
+    }
+
+    // Navegación principal
+    const page = pages.find(
+      p => p.en === label || p.es === label
+    );
 
     if (page) {
       link.textContent = isSpanish ? page.es : page.en;
-      link.href = root + (isSpanish ? "es/" : "") + page.file;
+      link.href = languageRoot + page.file;
     }
 
-    if (label === "EN" || label === "ES") {
-      const currentFile = path.split("/").pop() || "index.html";
-      const file = pages.some(p => p.file === currentFile)
-        ? currentFile
-        : "index.html";
-
-      link.href = root + (label === "ES" ? "es/" : "") + file;
-    }
   });
-});
 
-document.addEventListener("DOMContentLoaded", function () {
-  const isSpanish = window.location.pathname
-    .split("/")
-    .includes("es");
+  // Título y enlace de la web
+  const brand = document.querySelector(".navbar-brand");
 
-  if (isSpanish) {
-    const brand = document.querySelector(".navbar-brand");
+  if (brand) {
+    brand.href = languageRoot;
 
-    if (brand) {
+    if (isSpanish) {
       brand.innerHTML =
         "Olivia Castellini-Pérez, PhD | Las poblaciones <em>importan</em>";
     }
   }
-});
+
+  document.documentElement.lang = isSpanish ? "es" : "en";
+
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", setupLanguage);
+} else {
+  setupLanguage();
+}

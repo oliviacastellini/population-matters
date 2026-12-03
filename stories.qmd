@@ -1,5 +1,7 @@
+
 ---
 title: "Blog"
+lang: en
 page-layout: full
 
 listing:
